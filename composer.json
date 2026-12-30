@@ -26,7 +26,7 @@
     "php": ">=8.3",
     "ext-intl": "*",
     "composer/installers": "^2.0",
-    "elgg/elgg": "~7.0.0",
+    "elgg/elgg": "^7.0",
     "twig/twig": "^3.0"
   },
   "autoload": {
@@ -41,6 +41,5 @@
     "audit": {
       "block-insecure": false
     }
-  },
-  "version": "4.0.0"
+  }
 }
