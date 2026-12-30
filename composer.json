@@ -17,7 +17,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeTwig",
+		"installer-name": "hypetwig",
 		"elgg-plugin": {
 			"id": "hypetwig"
 		}
